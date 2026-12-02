@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Car Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🏎️ Highway Racer</h1>
+
+        <div class="score-board">
+            <div>Score: <span id="score">0</span></div>
+            <div>Best: <span id="best">0</span></div>
+        </div>
+
+        <div class="game-container">
+
+            <canvas id="gameCanvas" width="440" height="620"></canvas>
+
+            <div class="overlay" id="overlay">
+                <h2 id="gameTitle">HIGHWAY RACER</h2>
+                <p id="gameMessage">
+                    Dodge traffic and score points!
+                </p>
+                <button id="startBtn">START RACE</button>
+            </div>
+
+        </div>
+
+        <div class="controls">
+            <button id="leftBtn">⬅️</button>
+            <button id="rightBtn">➡️</button>
+        </div>
+
+        <div class="game-buttons">
+            <button id="pauseBtn">⏸ Pause</button>
+            <button id="restartBtn">↻ Restart</button>
+        </div>
+
+        <p class="instructions">
+            Use Arrow Keys or buttons to control your car.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
